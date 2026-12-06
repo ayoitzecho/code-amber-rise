@@ -162,7 +162,7 @@ class _MathMissionState extends State<MathMission> {
               Text(
                 'Problem $_problemsSolved / $_problemsRequired',
                 style: TextStyle(
-                  color: Colors.white.withOpacity(0.6),
+                  color: Colors.white.withValues(alpha: 0.6),
                   fontSize: 16,
                   fontWeight: FontWeight.w500,
                 ),
@@ -186,9 +186,9 @@ class _MathMissionState extends State<MathMission> {
                   boxShadow: [
                     BoxShadow(
                       color: _isCorrect
-                          ? AppColors.success.withOpacity(0.3)
+                          ? AppColors.success.withValues(alpha: 0.3)
                           : _showError
-                              ? AppColors.error.withOpacity(0.3)
+                              ? AppColors.error.withValues(alpha: 0.3)
                               : Colors.transparent,
                       blurRadius: 20,
                       spreadRadius: 5,
@@ -224,7 +224,7 @@ class _MathMissionState extends State<MathMission> {
                 decoration: InputDecoration(
                   hintText: 'Your answer',
                   hintStyle: TextStyle(
-                    color: Colors.white.withOpacity(0.3),
+                    color: Colors.white.withValues(alpha: 0.3),
                   ),
                   filled: true,
                   fillColor: AppColors.surface,

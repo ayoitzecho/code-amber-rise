@@ -138,7 +138,7 @@ class _PhotoMissionState extends State<PhotoMission> {
                   Text(
                     'Photo $_photosTaken of $_photosRequired',
                     style: TextStyle(
-                      color: Colors.white.withOpacity(0.6),
+                      color: Colors.white.withValues(alpha: 0.6),
                       fontSize: 16,
                     ),
                   ),
@@ -149,7 +149,7 @@ class _PhotoMissionState extends State<PhotoMission> {
                     child: LinearProgressIndicator(
                       value: _photosTaken / _photosRequired,
                       minHeight: 8,
-                      backgroundColor: Colors.white.withOpacity(0.1),
+                      backgroundColor: Colors.white.withValues(alpha: 0.1),
                       valueColor: AlwaysStoppedAnimation<Color>(
                         Color.lerp(
                           AppColors.primary,
@@ -191,7 +191,7 @@ class _PhotoMissionState extends State<PhotoMission> {
                       child: Container(
                         margin: const EdgeInsets.all(16),
                         decoration: BoxDecoration(
-                          color: AppColors.success.withOpacity(0.3),
+                          color: AppColors.success.withValues(alpha: 0.3),
                           borderRadius: BorderRadius.circular(24),
                         ),
                         child: const Center(
@@ -275,7 +275,7 @@ class _PhotoMissionState extends State<PhotoMission> {
             Text(
               'Initializing camera...',
               style: TextStyle(
-                color: Colors.white.withOpacity(0.6),
+                color: Colors.white.withValues(alpha: 0.6),
                 fontSize: 16,
               ),
             ),

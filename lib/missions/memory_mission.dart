@@ -142,7 +142,7 @@ class _MemoryMissionState extends State<MemoryMission> {
               Text(
                 'Find all $_totalPairs matching pairs',
                 style: TextStyle(
-                  color: Colors.white.withOpacity(0.6),
+                  color: Colors.white.withValues(alpha: 0.6),
                   fontSize: 16,
                 ),
               ),
@@ -167,7 +167,7 @@ class _MemoryMissionState extends State<MemoryMission> {
                 child: LinearProgressIndicator(
                   value: _matchesFound / _totalPairs,
                   minHeight: 8,
-                  backgroundColor: Colors.white.withOpacity(0.1),
+                  backgroundColor: Colors.white.withValues(alpha: 0.1),
                   valueColor: AlwaysStoppedAnimation<Color>(
                     Color.lerp(
                       AppColors.primary,
@@ -221,7 +221,7 @@ class _MemoryMissionState extends State<MemoryMission> {
           Text(
             label,
             style: TextStyle(
-              color: Colors.white.withOpacity(0.6),
+              color: Colors.white.withValues(alpha: 0.6),
               fontSize: 12,
             ),
           ),
@@ -252,8 +252,8 @@ class _MemoryMissionState extends State<MemoryMission> {
             if (card.isFlipped || card.isMatched)
               BoxShadow(
                 color: card.isMatched
-                    ? AppColors.success.withOpacity(0.3)
-                    : AppColors.primary.withOpacity(0.3),
+                    ? AppColors.success.withValues(alpha: 0.3)
+                    : AppColors.primary.withValues(alpha: 0.3),
                 blurRadius: 12,
                 spreadRadius: 2,
               ),

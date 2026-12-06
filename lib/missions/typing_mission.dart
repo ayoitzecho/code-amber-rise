@@ -188,7 +188,7 @@ class _TypingMissionState extends State<TypingMission> {
               Text(
                 'Sentence ${_sentencesCompleted + 1} of $_sentencesRequired',
                 style: TextStyle(
-                  color: Colors.white.withOpacity(0.6),
+                  color: Colors.white.withValues(alpha: 0.6),
                   fontSize: 16,
                 ),
               ),
@@ -213,9 +213,9 @@ class _TypingMissionState extends State<TypingMission> {
                   boxShadow: [
                     BoxShadow(
                       color: _showSuccess
-                          ? AppColors.success.withOpacity(0.3)
+                          ? AppColors.success.withValues(alpha: 0.3)
                           : _showError
-                              ? AppColors.error.withOpacity(0.3)
+                              ? AppColors.error.withValues(alpha: 0.3)
                               : Colors.transparent,
                       blurRadius: 20,
                       spreadRadius: 5,
@@ -257,7 +257,7 @@ class _TypingMissionState extends State<TypingMission> {
                   Text(
                     'Accuracy: ',
                     style: TextStyle(
-                      color: Colors.white.withOpacity(0.6),
+                      color: Colors.white.withValues(alpha: 0.6),
                       fontSize: 14,
                     ),
                   ),
@@ -290,7 +290,7 @@ class _TypingMissionState extends State<TypingMission> {
                 decoration: InputDecoration(
                   hintText: 'Start typing here...',
                   hintStyle: TextStyle(
-                    color: Colors.white.withOpacity(0.3),
+                    color: Colors.white.withValues(alpha: 0.3),
                   ),
                   filled: true,
                   fillColor: AppColors.surface,

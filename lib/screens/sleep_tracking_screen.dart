@@ -152,7 +152,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
                     shape: BoxShape.circle,
                     gradient: RadialGradient(
                       colors: [
-                        Color(record.qualityColor).withOpacity(0.3),
+                        Color(record.qualityColor).withValues(alpha: 0.3),
                         Colors.transparent,
                       ],
                     ),
@@ -256,7 +256,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
           Text(
             label,
             style: TextStyle(
-              color: Colors.white.withOpacity(0.8),
+              color: Colors.white.withValues(alpha: 0.8),
               fontSize: 16,
             ),
           ),
@@ -316,14 +316,14 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
                   gradient: RadialGradient(
                     colors: [
                       AppColors.surfaceHigh,
-                      AppColors.surfaceHigh.withOpacity(0.3),
+                      AppColors.surfaceHigh.withValues(alpha: 0.3),
                       Colors.transparent,
                     ],
                     stops: const [0.3, 0.6, 1.0],
                   ),
                   boxShadow: [
                     BoxShadow(
-                      color: AppColors.surfaceHigh.withOpacity(0.4),
+                      color: AppColors.surfaceHigh.withValues(alpha: 0.4),
                       blurRadius: 60,
                       spreadRadius: 20,
                     ),
@@ -358,7 +358,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
           Text(
             'Place your phone on the mattress\nto track your sleep patterns',
             style: TextStyle(
-              color: Colors.white.withOpacity(0.6),
+              color: Colors.white.withValues(alpha: 0.6),
               fontSize: 16,
               height: 1.5,
             ),
@@ -460,7 +460,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
           Text(
             text,
             style: TextStyle(
-              color: Colors.white.withOpacity(0.8),
+              color: Colors.white.withValues(alpha: 0.8),
               fontSize: 16,
             ),
           ),
@@ -487,10 +487,10 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
                   padding: const EdgeInsets.symmetric(
                       horizontal: 16, vertical: 8),
                   decoration: BoxDecoration(
-                    color: AppColors.surfaceHigh.withOpacity(0.2),
+                    color: AppColors.surfaceHigh.withValues(alpha: 0.2),
                     borderRadius: BorderRadius.circular(20),
                     border: Border.all(
-                      color: AppColors.surfaceHigh.withOpacity(0.4),
+                      color: AppColors.surfaceHigh.withValues(alpha: 0.4),
                     ),
                   ),
                   child: const Row(
@@ -525,7 +525,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
                     gradient: RadialGradient(
                       colors: [
                         Color(phase.color),
-                        Color(phase.color).withOpacity(0.3),
+                        Color(phase.color).withValues(alpha: 0.3),
                         Colors.transparent,
                       ],
                       stops: const [0.2, 0.5, 1.0],
@@ -567,7 +567,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
                 Text(
                   'Movement',
                   style: TextStyle(
-                    color: Colors.white.withOpacity(0.5),
+                    color: Colors.white.withValues(alpha: 0.5),
                     fontSize: 14,
                   ),
                 ),
@@ -576,7 +576,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
                   width: 200,
                   height: 4,
                   decoration: BoxDecoration(
-                    color: Colors.white.withOpacity(0.1),
+                    color: Colors.white.withValues(alpha: 0.1),
                     borderRadius: BorderRadius.circular(2),
                   ),
                   child: FractionallySizedBox(
@@ -599,7 +599,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
             Text(
               'Tap anywhere to wake up',
               style: TextStyle(
-                color: Colors.white.withOpacity(0.3),
+                color: Colors.white.withValues(alpha: 0.3),
                 fontSize: 14,
               ),
             ),
@@ -620,7 +620,7 @@ class _SleepTrackingScreenState extends State<SleepTrackingScreen>
         ),
         content: Text(
           'You\'ve been sleeping for ${_formatDuration(_elapsedTime)}',
-          style: TextStyle(color: Colors.white.withOpacity(0.8)),
+          style: TextStyle(color: Colors.white.withValues(alpha: 0.8)),
         ),
         actions: [
           TextButton(

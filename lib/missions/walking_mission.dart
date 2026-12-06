@@ -114,7 +114,7 @@ class _WalkingMissionState extends State<WalkingMission> {
               Text(
                 'Walk around to wake yourself up',
                 style: TextStyle(
-                  color: Colors.white.withOpacity(0.6),
+                  color: Colors.white.withValues(alpha: 0.6),
                   fontSize: 16,
                 ),
                 textAlign: TextAlign.center,
@@ -135,7 +135,7 @@ class _WalkingMissionState extends State<WalkingMission> {
                       color: AppColors.surface,
                       boxShadow: [
                         BoxShadow(
-                          color: AppColors.success.withOpacity(_progress * 0.3),
+                          color: AppColors.success.withValues(alpha: _progress * 0.3),
                           blurRadius: 40,
                           spreadRadius: 10,
                         ),
@@ -150,7 +150,7 @@ class _WalkingMissionState extends State<WalkingMission> {
                     child: CircularProgressIndicator(
                       value: _progress,
                       strokeWidth: 12,
-                      backgroundColor: Colors.white.withOpacity(0.1),
+                      backgroundColor: Colors.white.withValues(alpha: 0.1),
                       valueColor: AlwaysStoppedAnimation<Color>(
                         Color.lerp(
                           AppColors.primary,
@@ -182,7 +182,7 @@ class _WalkingMissionState extends State<WalkingMission> {
                       Text(
                         'of $_targetSteps steps',
                         style: TextStyle(
-                          color: Colors.white.withOpacity(0.6),
+                          color: Colors.white.withValues(alpha: 0.6),
                           fontSize: 18,
                           fontWeight: FontWeight.w500,
                         ),
@@ -200,8 +200,8 @@ class _WalkingMissionState extends State<WalkingMission> {
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
                     colors: [
-                      AppColors.success.withOpacity(0.2),
-                      AppColors.primary.withOpacity(0.2),
+                      AppColors.success.withValues(alpha: 0.2),
+                      AppColors.primary.withValues(alpha: 0.2),
                     ],
                   ),
                   borderRadius: BorderRadius.circular(20),
@@ -213,7 +213,7 @@ class _WalkingMissionState extends State<WalkingMission> {
                     Icon(
                       Icons.directions_walk,
                       size: 40,
-                      color: Colors.white.withOpacity(0.8),
+                      color: Colors.white.withValues(alpha: 0.8),
                     )
                         .animate(onPlay: (controller) => controller.repeat())
                         .moveY(begin: 0, end: -5, duration: 500.ms)
@@ -223,7 +223,7 @@ class _WalkingMissionState extends State<WalkingMission> {
                     Icon(
                       Icons.directions_walk,
                       size: 40,
-                      color: Colors.white.withOpacity(0.6),
+                      color: Colors.white.withValues(alpha: 0.6),
                     )
                         .animate(onPlay: (controller) => controller.repeat(), delay: 250.ms)
                         .moveY(begin: 0, end: -5, duration: 500.ms)
@@ -233,7 +233,7 @@ class _WalkingMissionState extends State<WalkingMission> {
                     Icon(
                       Icons.directions_walk,
                       size: 40,
-                      color: Colors.white.withOpacity(0.4),
+                      color: Colors.white.withValues(alpha: 0.4),
                     )
                         .animate(onPlay: (controller) => controller.repeat(), delay: 500.ms)
                         .moveY(begin: 0, end: -5, duration: 500.ms)
@@ -251,7 +251,7 @@ class _WalkingMissionState extends State<WalkingMission> {
                 child: LinearProgressIndicator(
                   value: _progress,
                   minHeight: 8,
-                  backgroundColor: Colors.white.withOpacity(0.1),
+                  backgroundColor: Colors.white.withValues(alpha: 0.1),
                   valueColor: AlwaysStoppedAnimation<Color>(
                     Color.lerp(
                       AppColors.primary,

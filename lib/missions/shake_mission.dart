@@ -118,7 +118,7 @@ class _ShakeMissionState extends State<ShakeMission> with SingleTickerProviderSt
                       color: AppColors.surface,
                       boxShadow: [
                         BoxShadow(
-                          color: AppColors.primary.withOpacity(_progress * 0.3),
+                          color: AppColors.primary.withValues(alpha: _progress * 0.3),
                           blurRadius: 40,
                           spreadRadius: 10,
                         ),
@@ -133,7 +133,7 @@ class _ShakeMissionState extends State<ShakeMission> with SingleTickerProviderSt
                     child: CircularProgressIndicator(
                       value: _progress,
                       strokeWidth: 12,
-                      backgroundColor: Colors.white.withOpacity(0.1),
+                      backgroundColor: Colors.white.withValues(alpha: 0.1),
                       valueColor: AlwaysStoppedAnimation<Color>(
                         Color.lerp(
                           AppColors.primary,
@@ -159,7 +159,7 @@ class _ShakeMissionState extends State<ShakeMission> with SingleTickerProviderSt
                       Text(
                         'of $_targetShakes',
                         style: TextStyle(
-                          color: Colors.white.withOpacity(0.6),
+                          color: Colors.white.withValues(alpha: 0.6),
                           fontSize: 20,
                           fontWeight: FontWeight.w500,
                         ),
@@ -185,8 +185,8 @@ class _ShakeMissionState extends State<ShakeMission> with SingleTickerProviderSt
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
                     colors: [
-                      AppColors.primary.withOpacity(0.2),
-                      AppColors.error.withOpacity(0.2),
+                      AppColors.primary.withValues(alpha: 0.2),
+                      AppColors.error.withValues(alpha: 0.2),
                     ],
                   ),
                   borderRadius: BorderRadius.circular(20),
@@ -208,7 +208,7 @@ class _ShakeMissionState extends State<ShakeMission> with SingleTickerProviderSt
                 child: LinearProgressIndicator(
                   value: _progress,
                   minHeight: 8,
-                  backgroundColor: Colors.white.withOpacity(0.1),
+                  backgroundColor: Colors.white.withValues(alpha: 0.1),
                   valueColor: AlwaysStoppedAnimation<Color>(
                     Color.lerp(
                       AppColors.primary,

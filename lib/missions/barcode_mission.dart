@@ -182,7 +182,7 @@ class _BarcodeMissionState extends State<BarcodeMission> {
                         ? 'Scan a barcode to register it for future alarms'
                         : 'Scan the registered barcode to dismiss',
                     style: TextStyle(
-                      color: Colors.white.withOpacity(0.6),
+                      color: Colors.white.withValues(alpha: 0.6),
                       fontSize: 14,
                     ),
                     textAlign: TextAlign.center,
@@ -256,7 +256,7 @@ class _BarcodeMissionState extends State<BarcodeMission> {
                       child: Container(
                         margin: const EdgeInsets.all(16),
                         decoration: BoxDecoration(
-                          color: AppColors.success.withOpacity(0.3),
+                          color: AppColors.success.withValues(alpha: 0.3),
                           borderRadius: BorderRadius.circular(24),
                         ),
                         child: const Center(
@@ -277,7 +277,7 @@ class _BarcodeMissionState extends State<BarcodeMission> {
                       child: Container(
                         margin: const EdgeInsets.all(16),
                         decoration: BoxDecoration(
-                          color: AppColors.error.withOpacity(0.3),
+                          color: AppColors.error.withValues(alpha: 0.3),
                           borderRadius: BorderRadius.circular(24),
                         ),
                         child: Center(
@@ -302,7 +302,7 @@ class _BarcodeMissionState extends State<BarcodeMission> {
                               Text(
                                 'Scan the registered barcode',
                                 style: TextStyle(
-                                  color: Colors.white.withOpacity(0.7),
+                                  color: Colors.white.withValues(alpha: 0.7),
                                   fontSize: 14,
                                 ),
                               ),
@@ -355,7 +355,7 @@ class _BarcodeMissionState extends State<BarcodeMission> {
                     Text(
                       'Difficulty ${widget.difficulty} — scans $_scanCount/$_requiredScans',
                       style: TextStyle(
-                        color: Colors.white.withOpacity(0.5),
+                        color: Colors.white.withValues(alpha: 0.5),
                         fontSize: 12,
                       ),
                     ),
